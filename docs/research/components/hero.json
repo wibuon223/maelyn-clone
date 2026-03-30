@@ -1,0 +1,136 @@
+{
+  "name": "HeroSection",
+  "description": "Main hero section with heading, subheading, CTA buttons, and mascot image",
+  "path": "src/components/HeroSection.tsx",
+  "content": {
+    "tag": "Next-Gen REST API",
+    "heading": "Maelyn API : ReRise",
+    "subheading": "Platform API yang dirancang untuk memberikan beragam fitur mulai dari AI, database, analytics, crypto, dan masih banyak lagi. Semua dalam satu API yang mudah digunakan, cepat, dan handal.",
+    "stats": [
+      { "number": "50", "label": "Users" },
+      { "number": "14 rb", "label": "API Calls" }
+    ],
+    "cta_buttons": [
+      {
+        "text": "Start Building",
+        "href": "https://dash.maelyn.eu",
+        "style": "primary",
+        "icon": "arrow-right"
+      },
+      {
+        "text": "View Documentation",
+        "href": "https://docs.maelyn.eu/",
+        "style": "secondary"
+      }
+    ]
+  },
+  "styles": {
+    "container": {
+      "minHeight": "600px",
+      "display": "flex",
+      "flexDirection": "column",
+      "justifyContent": "center",
+      "alignItems": "center",
+      "padding": "64px 24px",
+      "backgroundColor": "#0f0f0f",
+      "position": "relative",
+      "overflow": "hidden"
+    },
+    "tag": {
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "color": "#6366f1",
+      "marginBottom": "16px",
+      "textTransform": "uppercase",
+      "letterSpacing": "0.05em"
+    },
+    "heading": {
+      "fontSize": "48px",
+      "fontWeight": "700",
+      "color": "#ffffff",
+      "maxWidth": "800px",
+      "textAlign": "center",
+      "lineHeight": "1.2",
+      "marginBottom": "24px"
+    },
+    "subheading": {
+      "fontSize": "18px",
+      "color": "#a0a0a0",
+      "maxWidth": "600px",
+      "textAlign": "center",
+      "lineHeight": "1.6",
+      "marginBottom": "32px"
+    },
+    "stats": {
+      "display": "flex",
+      "gap": "32px",
+      "justifyContent": "center",
+      "marginBottom": "32px",
+      "fontSize": "14px",
+      "color": "#a0a0a0"
+    },
+    "button_group": {
+      "display": "flex",
+      "gap": "16px",
+      "justifyContent": "center",
+      "flexWrap": "wrap",
+      "marginBottom": "48px"
+    },
+    "button_primary": {
+      "backgroundColor": "#6366f1",
+      "color": "#ffffff",
+      "padding": "12px 24px",
+      "borderRadius": "8px",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "border": "none",
+      "cursor": "pointer",
+      "transition": "all 0.3s ease",
+      "hover": {
+        "backgroundColor": "#4f46e5"
+      }
+    },
+    "button_secondary": {
+      "backgroundColor": "transparent",
+      "color": "#ffffff",
+      "padding": "12px 24px",
+      "borderRadius": "8px",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "border": "1px solid #2a2a2a",
+      "cursor": "pointer",
+      "transition": "all 0.3s ease",
+      "hover": {
+        "borderColor": "#6366f1"
+      }
+    }
+  },
+  "assets": {
+    "mascot_image": "public/images/mascot.png",
+    "background_glitch": "public/images/glitch.png"
+  },
+  "responsive": {
+    "mobile": {
+      "padding": "48px 16px",
+      "minHeight": "400px",
+      "heading": {
+        "fontSize": "32px"
+      },
+      "subheading": {
+        "fontSize": "16px"
+      },
+      "button_group": {
+        "flexDirection": "column"
+      }
+    },
+    "tablet": {
+      "padding": "56px 24px",
+      "heading": {
+        "fontSize": "40px"
+      }
+    },
+    "desktop": {
+      "padding": "64px 48px"
+    }
+  }
+}

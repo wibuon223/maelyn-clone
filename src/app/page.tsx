@@ -1,9 +1,21 @@
+import { Navbar } from '@/components/Navbar';
+import { HeroSection } from '@/components/HeroSection';
+import { FeaturesGrid } from '@/components/FeaturesGrid';
+import { WhyChooseSection } from '@/components/WhyChooseSection';
+import { PricingSection } from '@/components/PricingSection';
+import { ProjectsSection } from '@/components/ProjectsSection';
+import { Footer } from '@/components/Footer';
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p className="text-muted-foreground">
-        Clone target not yet built. Run <code className="font-mono text-foreground">/clone-website</code> to start.
-      </p>
-    </main>
+    <div className="min-h-screen bg-[#0f0f0f]">
+      <Navbar />
+      <HeroSection />
+      <FeaturesGrid />
+      <WhyChooseSection />
+      <PricingSection />
+      <ProjectsSection />
+      <Footer />
+    </div>
   );
 }

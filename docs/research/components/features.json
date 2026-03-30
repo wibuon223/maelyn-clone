@@ -1,0 +1,146 @@
+{
+  "name": "FeaturesGrid",
+  "description": "6-column grid showcasing all major API categories",
+  "path": "src/components/FeaturesGrid.tsx",
+  "heading": "All-in-One API Platform",
+  "subheading": "Maelyn API menghadirkan berbagai layanan dalam satu platform terintegrasi",
+  "features": [
+    {
+      "id": "ai",
+      "icon": "ai.svg",
+      "title": "AI Tools",
+      "description": "Generate teks, gambar, dan video dengan AI terdepan dari GPT-4 hingga Stable Diffusion",
+      "tags": ["GPT-4", "DALL-E", "Stable Diffusion"]
+    },
+    {
+      "id": "payment",
+      "icon": "payment.svg",
+      "title": "Payment Gateway",
+      "description": "Integrasi pembayaran aman untuk berbagai metode pembayaran digital",
+      "tags": ["VA", "E-Wallet", "QRIS", "Credit Card"]
+    },
+    {
+      "id": "media",
+      "icon": "media.svg",
+      "title": "Media Tools",
+      "description": "Downloader dan converter media dari berbagai platform populer",
+      "tags": ["YouTube", "TikTok", "Instagram", "Twitter"]
+    },
+    {
+      "id": "entertainment",
+      "icon": "entertainment.svg",
+      "title": "Entertainment DB",
+      "description": "Database lengkap anime, manga, komik, dan film dengan metadata kaya",
+      "tags": ["Anime", "Manga", "Comics", "Movies"]
+    },
+    {
+      "id": "web",
+      "icon": "web.svg",
+      "title": "Web Tools",
+      "description": "Tools untuk pengembangan web seperti screenshot dan PDF generator",
+      "tags": ["Screenshot", "PDF", "URL", "QR"]
+    },
+    {
+      "id": "utilities",
+      "icon": "utilities.svg",
+      "title": "Utilities",
+      "description": "Berbagai utilitas berguna seperti converter dan validator",
+      "tags": ["Converter", "Validator", "Generator"]
+    }
+  ],
+  "styles": {
+    "container": {
+      "padding": "64px 24px",
+      "backgroundColor": "#0f0f0f",
+      "borderTop": "1px solid #2a2a2a"
+    },
+    "heading": {
+      "fontSize": "36px",
+      "fontWeight": "700",
+      "color": "#ffffff",
+      "textAlign": "center",
+      "marginBottom": "16px"
+    },
+    "subheading": {
+      "fontSize": "16px",
+      "color": "#a0a0a0",
+      "textAlign": "center",
+      "maxWidth": "600px",
+      "margin": "0 auto 48px"
+    },
+    "grid": {
+      "display": "grid",
+      "gridTemplateColumns": "repeat(auto-fit, minmax(280px, 1fr))",
+      "gap": "24px",
+      "maxWidth": "1200px",
+      "margin": "0 auto"
+    },
+    "card": {
+      "padding": "24px",
+      "backgroundColor": "#1a1a1a",
+      "border": "1px solid #2a2a2a",
+      "borderRadius": "12px",
+      "transition": "all 0.3s ease",
+      "hover": {
+        "borderColor": "#6366f1",
+        "boxShadow": "0 0 20px rgba(99, 102, 241, 0.1)"
+      }
+    },
+    "icon": {
+      "width": "48px",
+      "height": "48px",
+      "marginBottom": "16px"
+    },
+    "title": {
+      "fontSize": "18px",
+      "fontWeight": "600",
+      "color": "#ffffff",
+      "marginBottom": "8px"
+    },
+    "description": {
+      "fontSize": "14px",
+      "color": "#a0a0a0",
+      "lineHeight": "1.5",
+      "marginBottom": "16px"
+    },
+    "tags": {
+      "display": "flex",
+      "gap": "8px",
+      "flexWrap": "wrap"
+    },
+    "tag": {
+      "fontSize": "12px",
+      "color": "#6366f1",
+      "backgroundColor": "rgba(99, 102, 241, 0.1)",
+      "padding": "4px 8px",
+      "borderRadius": "4px"
+    }
+  },
+  "stats": {
+    "categories": "6+ Kategori API",
+    "endpoints": "100+ Endpoint",
+    "uptime": "98.9% Uptime",
+    "support": "24/7 Support"
+  },
+  "responsive": {
+    "mobile": {
+      "padding": "48px 16px",
+      "heading": {
+        "fontSize": "28px"
+      },
+      "grid": {
+        "gridTemplateColumns": "1fr"
+      }
+    },
+    "tablet": {
+      "grid": {
+        "gridTemplateColumns": "repeat(2, 1fr)"
+      }
+    },
+    "desktop": {
+      "grid": {
+        "gridTemplateColumns": "repeat(3, 1fr)"
+      }
+    }
+  }
+}

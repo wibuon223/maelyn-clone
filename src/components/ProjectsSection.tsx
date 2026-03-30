@@ -50,34 +50,39 @@ const projects = [
 
 export function ProjectsSection() {
   return (
-    <section className="border-t border-[#2a2a2a] bg-[#0f0f0f] px-6 py-20 md:py-32">
+    <section className="border-t border-[#2a2a2a] bg-[#0f0f0f] px-4 sm:px-6 py-20 md:py-32">
       <div className="mx-auto max-w-6xl">
         {/* Header */}
         <div className="mb-16 text-center">
-          <h2 className="mb-4 text-4xl font-bold text-white md:text-5xl">
+          <h2 className="mb-4 text-3xl sm:text-4xl md:text-5xl font-bold text-white animate-fade-in">
             Other Projects & Services
           </h2>
-          <p className="text-lg text-[#a0a0a0]">
+          <p className="text-base sm:text-lg text-[#a0a0a0] animate-fade-in-up animation-delay-200">
             Eksplorasi ekosistem lengkap dari layanan yang kami kembangkan
           </p>
         </div>
 
         {/* Projects Grid */}
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {projects.map((project) => (
+          {projects.map((project, idx) => (
             <Link
               key={project.id}
               href={project.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group rounded-lg border border-[#2a2a2a] bg-[#1a1a1a] p-6 transition hover:border-[#6366f1] hover:shadow-lg hover:shadow-[#6366f1]/20"
+              className="card-hover group animate-fade-in-up"
+              style={{ animationDelay: `${idx * 100}ms` }}
             >
-              <div className="mb-4 text-4xl">{project.icon}</div>
-              <h3 className="mb-2 text-xl font-bold text-white">{project.name}</h3>
-              <p className="mb-4 text-sm text-[#a0a0a0]">{project.description}</p>
-              <div className="inline-flex items-center gap-2 text-sm text-[#6366f1] transition group-hover:gap-3">
+              <div className="mb-4 text-4xl group-hover:scale-125 transition-transform duration-300">
+                {project.icon}
+              </div>
+              <h3 className="mb-2 text-lg sm:text-xl font-bold text-white">{project.name}</h3>
+              <p className="mb-4 text-xs sm:text-sm text-[#a0a0a0] line-clamp-3 group-hover:line-clamp-none transition-all duration-300">
+                {project.description}
+              </p>
+              <div className="inline-flex items-center gap-2 text-xs sm:text-sm text-[#6366f1] transition-all duration-300 group-hover:gap-3">
                 <span>Visit {project.name.split(' ')[0]}</span>
-                <ExternalLink className="h-4 w-4" />
+                <ExternalLink className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
               </div>
             </Link>
           ))}

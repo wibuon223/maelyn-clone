@@ -57,28 +57,29 @@ const plans = [
 
 export function PricingSection() {
   return (
-    <section className="border-t border-[#2a2a2a] bg-[#0f0f0f] px-6 py-20 md:py-32">
+    <section className="border-t border-[#2a2a2a] bg-[#0f0f0f] px-4 sm:px-6 py-20 md:py-32">
       <div className="mx-auto max-w-6xl">
         {/* Header */}
         <div className="mb-16 text-center">
-          <h2 className="mb-4 text-4xl font-bold text-white md:text-5xl">
+          <h2 className="mb-4 text-3xl sm:text-4xl md:text-5xl font-bold text-white animate-fade-in">
             Simple, Transparent Pricing
           </h2>
-          <p className="text-lg text-[#a0a0a0]">
+          <p className="text-base sm:text-lg text-[#a0a0a0] animate-fade-in-up animation-delay-200">
             Pilih paket yang sesuai dengan kebutuhan Anda. Upgrade atau downgrade kapan saja.
           </p>
         </div>
 
         {/* Pricing Cards */}
         <div className="mb-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-          {plans.map((plan) => (
+          {plans.map((plan, idx) => (
             <div
               key={plan.name}
-              className={`relative rounded-lg border p-6 transition ${
+              className={`relative rounded-lg border p-6 transition-all duration-300 group hover:shadow-lg animate-fade-in-up ${
                 plan.popular
-                  ? 'border-[#6366f1] bg-[#6366f1]/10 ring-1 ring-[#6366f1]'
-                  : 'border-[#2a2a2a] bg-[#1a1a1a]'
+                  ? 'border-[#6366f1] bg-[#6366f1]/10 ring-1 ring-[#6366f1] md:col-span-1 lg:scale-105'
+                  : 'border-[#2a2a2a] bg-[#1a1a1a] hover:border-[#6366f1]/50'
               }`}
+              style={{ animationDelay: `${idx * 100}ms` }}
             >
               {plan.badge && (
                 <div className="absolute -top-3 left-6 inline-block rounded-full bg-[#6366f1] px-3 py-1 text-xs font-semibold text-white">
@@ -93,20 +94,20 @@ export function PricingSection() {
               )}
 
               <div className="mb-6">
-                <h3 className="mb-2 text-xl font-bold text-white">{plan.name}</h3>
-                <p className="text-sm text-[#a0a0a0]">{plan.description}</p>
+                <h3 className="mb-2 text-lg sm:text-xl font-bold text-white">{plan.name}</h3>
+                <p className="text-xs sm:text-sm text-[#a0a0a0]">{plan.description}</p>
               </div>
 
               <div className="mb-6">
-                <span className="text-3xl font-bold text-white">{plan.price}</span>
+                <span className="text-2xl sm:text-3xl font-bold text-white">{plan.price}</span>
               </div>
 
               <Link
                 href="https://dash.maelyn.eu"
-                className={`mb-6 block rounded-lg px-4 py-2 text-center font-semibold transition ${
+                className={`mb-6 block rounded-lg px-4 py-2 text-center text-xs sm:text-sm font-semibold transition-all duration-300 ${
                   plan.popular
-                    ? 'bg-[#6366f1] text-white hover:bg-[#4f46e5]'
-                    : 'border border-[#2a2a2a] text-white hover:border-[#6366f1]'
+                    ? 'bg-[#6366f1] text-white hover:bg-[#4f46e5] hover:shadow-lg hover:shadow-[#6366f1]/50'
+                    : 'border border-[#2a2a2a] text-white hover:border-[#6366f1] hover:bg-[#6366f1]/10'
                 }`}
               >
                 Get Started
@@ -114,8 +115,8 @@ export function PricingSection() {
 
               <ul className="space-y-3">
                 {plan.features.map((feature) => (
-                  <li key={feature} className="flex items-center gap-3 text-sm text-[#a0a0a0]">
-                    <Check className="h-4 w-4 text-[#6366f1]" />
+                  <li key={feature} className="flex items-start gap-3 text-xs sm:text-sm text-[#a0a0a0] group/item">
+                    <Check className="h-4 w-4 text-[#6366f1] mt-0.5 flex-shrink-0 group-hover/item:scale-125 transition-transform duration-300" />
                     <span>{feature}</span>
                   </li>
                 ))}
@@ -126,12 +127,12 @@ export function PricingSection() {
 
         {/* Footer Note */}
         <div className="text-center">
-          <p className="mb-4 text-[#a0a0a0]">
+          <p className="mb-4 text-xs sm:text-sm text-[#a0a0a0]">
             Semua paket termasuk akses ke seluruh API endpoints dan fitur platform
           </p>
           <Link
             href="https://dash.maelyn.eu"
-            className="text-[#6366f1] transition hover:text-[#4f46e5]"
+            className="text-[#6366f1] transition-all duration-300 hover:text-[#4f46e5] hover:underline text-xs sm:text-sm"
           >
             Lihat perbandingan lengkap →
           </Link>
